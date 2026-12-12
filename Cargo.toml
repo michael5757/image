@@ -40,7 +40,7 @@ all-features = true
 rustdoc-args = ["--cfg", "docsrs"]
 
 [dependencies]
-bytemuck = { version = "1.8.0", features = ["extern_crate_alloc"] } # includes cast_vec
+bytemuck = { version = "1.8.0", features = ["derive", "extern_crate_alloc"] } # includes cast_vec
 byteorder-lite = "0.1.0"
 moxcms = { version = "0.8.0", default-features = false, features = [
     "avx_shaper_fixed_point_paths",
